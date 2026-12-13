@@ -1,0 +1,7 @@
+- [Home](/)
+- [How to use](how-to-use.md)
+- [Features](features.md)
+- [Help](help.md)
+- [Screenshots](screenshots.md)
+- [Versions](versions.md)
+- [Privacy policy](PRIVACY.md)
