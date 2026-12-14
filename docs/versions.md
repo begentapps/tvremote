@@ -20,3 +20,5 @@ The first version.
 - Type on the TV with your phone's keyboard.
 - Opens TV apps, finds which popular apps are installed, and pins favourites to the remote.
 - Shortcuts: buttons, apps and pauses in order, run with one tap. Starts with shortcuts for Netflix and Plex.
+- **Light or dark**: follows your phone, or choose Light or Dark with the **◐** button.
+- Recognises a TV even after it moves from Wi-Fi to a network cable, so it doesn't need pairing again.

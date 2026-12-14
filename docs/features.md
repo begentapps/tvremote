@@ -41,7 +41,7 @@
 
 ## Look and feel
 
-- Follows your phone's **light or dark** setting.
+- **Light or dark**: follows your phone's setting, or tap **◐** at the top of any page to choose **Light** or **Dark** for the app.
 - Big buttons, laid out like a real remote, in portrait.
 
 ## Which TVs work

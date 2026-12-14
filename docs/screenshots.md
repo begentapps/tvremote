@@ -9,6 +9,7 @@ Click any picture to see it larger.
   <figure><img src="images/screenshots/04-shortcuts.jpg" alt="The Shortcuts page"><figcaption><strong>Shortcuts.</strong> Run one, or edit it.</figcaption></figure>
   <figure><img src="images/screenshots/05-edit-shortcut.jpg" alt="Editing a shortcut"><figcaption><strong>Editing a shortcut:</strong> open Netflix, wait 8 seconds, press OK.</figcaption></figure>
   <figure><img src="images/screenshots/06-tvs.jpg" alt="The TVs page"><figcaption><strong>TVs.</strong> Each TV in the house, with your own name for it.</figcaption></figure>
+  <figure><img src="images/screenshots/07-remote-dark.jpg" alt="The Remote page in dark mode"><figcaption><strong>Dark mode.</strong> Follows your phone, or choose it with ◐.</figcaption></figure>
 </div>
 
 The screenshots show sample TVs and shortcuts, and were taken with no TV on the network, so they say *not connected*.

@@ -33,6 +33,10 @@ Hold an arrow, a volume button or a channel button to keep it repeating, just li
 
 **Power** switches the TV off. If the TV is already off, TV Remote tries to wake it up (see [Help](help.md) if that doesn't work for your TV).
 
+## Light or dark
+
+Tap **◐** in the top-right corner of any page and choose **Automatic** (the same as your phone), **Light** or **Dark**. The app changes straight away and remembers your choice.
+
 ## Typing on the TV
 
 To type a search or a password, first select the search or text box **on the TV**. Then tap **⌨ Type** on the **Remote** page, type on your phone and tap **Send**.
