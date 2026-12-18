@@ -22,3 +22,7 @@ The first version.
 - Shortcuts: buttons, apps and pauses in order, run with one tap. Starts with shortcuts for Netflix and Plex.
 - **Light or dark**: follows your phone, or choose Light or Dark with the **◐** button.
 - Recognises a TV even after it moves from Wi-Fi to a network cable, so it doesn't need pairing again.
+- **LG and Google TV (beta)**: finds and controls LG webOS TVs (choose **Allow** on the TV once) and Google TV / Android TV sets such as Sony Bravia (type the code the TV shows once).
+- **Greyed-out buttons** for keys the TV you're controlling doesn't have.
+- **Shortcuts across brands**: an app step finds the same app on each kind of TV.
+- **Diagnostic report**: if a TV doesn't work, send the developer a report from **TVs › Problems?**. You see the email before it's sent.

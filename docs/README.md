@@ -1,10 +1,10 @@
 # TV Remote
 
-<img src="images/feature-graphic.jpg" alt="TV Remote: your Samsung TVs, from your phone" class="wide">
+<img src="images/feature-graphic.jpg" alt="TV Remote: your TVs, from your phone" class="wide">
 
-TV Remote turns your phone into a remote control for your **Samsung smart TVs**. It finds the TVs on your Wi-Fi, asks each one for permission once, and then gives you every button of the TV's own remote, your TV apps one tap away, and **shortcuts**: several buttons and apps run in order with a single tap.
+TV Remote turns your phone into a remote control for your **smart TVs**. It finds the TVs on your Wi-Fi, asks each one for permission once, and then gives you every button of the TV's own remote, your TV apps one tap away, and **shortcuts**: several buttons and apps run in order with a single tap.
 
-It works with Samsung smart TVs from 2016 onwards (the ones that run Samsung's Tizen system). The phone and the TV just need to be on the same Wi-Fi.
+It works with **Samsung** smart TVs from 2016 onwards (the ones that run Samsung's Tizen system). Support for **LG** (webOS) and **Google TV / Android TV** (for example Sony, TCL and Philips) is new and in **beta**. The phone and the TV just need to be on the same Wi-Fi.
 
 ## Highlights
 
@@ -12,7 +12,7 @@ It works with Samsung smart TVs from 2016 onwards (the ones that run Samsung's T
   <div class="card"><strong>The whole remote</strong><span>Power, Source, Home, Menu, the arrow pad and OK, volume, channels, playback, the coloured keys, a number pad and Guide. Arrows, volume and channels repeat while you hold them.</span></div>
   <div class="card"><strong>Your apps, one tap away</strong><span>Netflix, YouTube, Plex, Prime Video and more, opened straight from your phone. Star the ones you use most to pin them to the remote.</span></div>
   <div class="card"><strong>Shortcuts</strong><span>Put buttons, apps and pauses in order, for example: open Netflix, wait 8 seconds, press OK. Then run it all with one tap.</span></div>
-  <div class="card"><strong>All your TVs</strong><span>Save every Samsung TV in the house under your own names, such as Lounge or Bedroom, and switch between them from the top of any page.</span></div>
+  <div class="card"><strong>All your TVs</strong><span>Save every TV in the house under your own names, such as Lounge or Bedroom, and switch between them from the top of any page. Mix brands if you like.</span></div>
   <div class="card"><strong>Type on the TV</strong><span>Type searches and passwords on your phone's keyboard instead of the on-screen one.</span></div>
   <div class="card"><strong>Private by design</strong><span>No account, no ads, no tracking. The app only talks to your TVs, on your own Wi-Fi.</span></div>
 </div>
@@ -40,4 +40,4 @@ TV Remote is **coming to iPhone**, and to **Android** after that. It isn't in th
 - [Versions](versions.md): what's new in each version
 - [Privacy policy](PRIVACY.md)
 
-TV Remote isn't made by or connected with Samsung. Samsung and Tizen are trademarks of Samsung Electronics.
+TV Remote isn't made by or connected with Samsung, LG, Google or Sony. Samsung, Tizen, LG, webOS, Google TV, Android TV and Sony are trademarks of their owners.

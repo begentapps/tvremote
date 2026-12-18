@@ -2,7 +2,7 @@
 
 # TV Remote
 
-> Your Samsung TVs, from your phone
+> Your TVs, from your phone
 
 - Every button on the remote, with arrows and volume that repeat while you hold them
 - Your TV apps one tap away, and shortcuts that do several things at once
