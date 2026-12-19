@@ -4,11 +4,11 @@ What's new in each version of TV Remote.
 
 | Version | iPhone | Android |
 |---|---|---|
-| **1.0** | In development | Coming later |
+| **1.0** | In testing (TestFlight) | Coming later |
 
 ## 1.0
 
-*In development*
+*In testing*
 
 The first version.
 
@@ -26,3 +26,5 @@ The first version.
 - **Greyed-out buttons** for keys the TV you're controlling doesn't have.
 - **Shortcuts across brands**: an app step finds the same app on each kind of TV.
 - **Diagnostic report**: if a TV doesn't work, send the developer a report from **TVs › Problems?**. You see the email before it's sent.
+- **OK works in the TV Guide** on Samsung TVs: it now changes channel on the first press.
+- **Steadier connection**: a dropped connection is noticed within seconds, and a button press that hits one is sent again instead of being lost.
