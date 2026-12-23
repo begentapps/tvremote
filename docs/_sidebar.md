@@ -5,3 +5,4 @@
 - [Screenshots](screenshots.md)
 - [Versions](versions.md)
 - [Privacy policy](PRIVACY.md)
+- [Our games](https://begentapps.github.io/ ':target=_self')
