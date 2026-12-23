@@ -51,6 +51,18 @@
     })();
   </script>
   <script>
+    // Tab titles: docsify uses the sidebar link's text ("Home", "How to play"), so put the name in front.
+    (function () {
+      var name = 'TV Remote';
+      function fix() {
+        var title = document.title;
+        if (title === 'Home') document.title = name;
+        else if (title.indexOf(name) !== 0) document.title = name + ': ' + title;
+      }
+      new MutationObserver(fix).observe(document.querySelector('title'), { childList: true });
+    })();
+  </script>
+  <script>
     window.$docsify = {
       name: '<img src="images/icon-256.png" alt="" class="sidebar-icon"> TV Remote',
       nameLink: '#/',
